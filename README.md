@@ -1,7 +1,7 @@
 ##
-Bonjour, je suis étudiant en 1ère année de BTS SIO, option SISR. Passionné par l'infrastructure réseau et la programmation, je développe mes compétences techniques à travers divers projets personnels.
+Bonjour, je suis en 2ème année de BTS SIO, option SISR (systèmes et réseaux). Je cherche un stage de 5 à 6 semaines avant fin mars 2027, puis une alternance en licence cybersécurité à partir de septembre 2027.
 
-Vous pouvez retrouver mes travaux et mon portfolio sur : https://portfoliosekou.netlify.app/
+Mes projets sont sur mon portfolio : https://portfoliosekou.netlify.app/
 
 <!--
 **sossa-trl1/sossa-trl1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
